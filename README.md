@@ -14,6 +14,7 @@ All Web Dev class code, assignments, and resource links from 100xDevs Winter Cam
 - [Day 08 · React State Management and R2 · 12 November 2026](Day-08/README.md)
 - [Day 09 · Frontend Project · 19 November 2026](Day-09/README.md)
 - [Day 10 · React Frontend · 20 November 2026](Day-10/README.md)
+- [Day 11 · Web Dev Assignments · 3 December 2026](Day-11/README.md)
 
 ## Class resources
 
@@ -37,6 +38,8 @@ All Web Dev class code, assignments, and resource links from 100xDevs Winter Cam
 | 09 | [Afternoon](Day-09/02-Afternoon/README.md) | — | [Notes](https://brindle-goal-102.notion.site/Part-2-Exchange-Project-41c46b36b2e98056a7f1c10a3100daad) |
 | 10 | [Morning](Day-10/01-Morning/README.md) | — | [Notes](https://brindle-goal-102.notion.site/Part-3-Exchange-Project-41d46b36b2e981c2940bd57ec1a1adbe) |
 | 10 | [Afternoon](Day-10/02-Afternoon/README.md) | — | [Notes](https://brindle-goal-102.notion.site/Part-4-Exchange-Project-41d46b36b2e981dfbb55c43c896c1f1a) |
+| 11 | [Morning](Day-11/01-Morning/README.md) | [Assignment](https://drive.google.com/drive/folders/18m0HQ_bgGAs_eq0X2bfRWtrtvj2tFSc_?usp=sharing) · [Solution](https://share.google/Yl3gRKbe907AGyIIn) | — |
+| 11 | [Afternoon](Day-11/02-Afternoon/README.md) | — | — |
 
 ## Getting started
 
@@ -59,4 +62,4 @@ Use Node.js 22 or newer and npm for the Node projects. Install dependencies insi
 - Classroom code and unfinished assignment files retain their teaching context. See each session README for run instructions and known limitations.
 - The Fundamentals/Prerequisites course folder is excluded.
 
-Resources reflect the Web Dev course attachments available on **20 November 2026**. Follow the [course page](https://100xdevs.com/new-courses/winter-camp-2026-online/content?parentId=f_b9a89e6f-7a72-44a0-bb9e-aef3643c352d) for class recordings and newly added sessions.
+Resources reflect the Web Dev course attachments available on **3 December 2026**. Follow the [course page](https://100xdevs.com/new-courses/winter-camp-2026-online/content?parentId=f_b9a89e6f-7a72-44a0-bb9e-aef3643c352d) for class recordings and newly added sessions.

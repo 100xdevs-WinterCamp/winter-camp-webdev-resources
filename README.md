@@ -16,6 +16,7 @@ All Web Dev class code, assignments, and resource links from 100xDevs Winter Cam
 - [Day 10 · React Frontend · 20 November 2026](Day-10/README.md)
 - [Day 11 · Web Dev Assignments · 3 December 2026](Day-11/README.md)
 - [Day 12 · Next.js · 7 December 2026](Day-12/README.md)
+- [Day 13 · Next.js · 8 December 2026](Day-13/README.md)
 
 ## Class resources
 
@@ -43,6 +44,8 @@ All Web Dev class code, assignments, and resource links from 100xDevs Winter Cam
 | 11 | [Afternoon](Day-11/02-Afternoon/README.md) | — | — |
 | 12 | [Morning](Day-12/01-Morning/README.md) | — | [Notes](https://brindle-goal-102.notion.site/Nextjs-PART-1-Frontend-Development-42e46b36b2e980d8b32bec96343ee962) |
 | 12 | [Afternoon](Day-12/02-Afternoon/README.md) | — | [Notes](https://brindle-goal-102.notion.site/Nextjs-PART-2-Backend-Development-42e46b36b2e980ec8043d4f029911ba1) |
+| 13 | [Morning](Day-13/01-Morning/README.md) | — | — |
+| 13 | [Afternoon](Day-13/02-Afternoon/README.md) | — | — |
 
 ## Getting started
 
@@ -65,4 +68,4 @@ Use Node.js 22 or newer and npm for the Node projects. Install dependencies insi
 - Classroom code and unfinished assignment files retain their teaching context. See each session README for run instructions and known limitations.
 - The Fundamentals/Prerequisites course folder is excluded.
 
-Resources reflect the Web Dev course attachments available on **7 December 2026**. Follow the [course page](https://100xdevs.com/new-courses/winter-camp-2026-online/content?parentId=f_b9a89e6f-7a72-44a0-bb9e-aef3643c352d) for class recordings and newly added sessions.
+Resources reflect the Web Dev course attachments available on **8 December 2026**. Follow the [course page](https://100xdevs.com/new-courses/winter-camp-2026-online/content?parentId=f_b9a89e6f-7a72-44a0-bb9e-aef3643c352d) for class recordings and newly added sessions.
